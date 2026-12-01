@@ -1,0 +1,9 @@
+GPU Accelerated Sobel Edge Detection
+Dataset: MNIST
+GPU: Tesla T4
+Images processed: 1000
+Image size: 28 x 28
+CPU execution time: 0.245970 seconds
+GPU execution time: 0.601929 seconds
+GPU speedup: 0.41x
+Execution completed successfully.

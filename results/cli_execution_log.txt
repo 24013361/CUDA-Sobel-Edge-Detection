@@ -1,0 +1,8 @@
+GPU: Tesla T4
+Images loaded: 1000
+Images processed: 1000
+CPU time: 0.080508 seconds
+GPU time: 0.001362 seconds
+GPU speedup: 59.09x
+Maximum CPU/GPU difference: 0.00000048
+Execution completed successfully.
