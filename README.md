@@ -38,7 +38,7 @@ bash run.sh
 ## Results
 The program processes 1,000 images in a single execution.
 Execution logs, comparison images and performance graphs
-are available in the results directory.
+are available in the main repository.
 
 ## Lessons Learned
 GPU acceleration does not always guarantee faster execution.
